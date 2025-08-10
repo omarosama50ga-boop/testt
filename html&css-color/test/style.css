@@ -1,0 +1,453 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    
+
+}
+
+
+ .scroll #btn{
+position: fixed;
+right: 20px;
+bottom: 20px;
+padding: 15px;
+background-color: rgb(60, 0, 255);
+cursor: pointer;
+width: 30px;
+height: 30px;
+  display: flex;
+text-align: center;
+justify-content: center;
+align-items: center;
+display: none;
+   
+
+}
+header {
+    background-color: #104def;
+display: flex;
+padding: 15px;
+color: white;
+align-items: center;
+gap: 10px;
+justify-content: center;
+position: sticky;
+top: 0;
+z-index: 100;
+
+
+}
+header  button{
+background-color:#34dd87;
+color: white;
+padding: 14px;
+cursor: pointer;
+outline: none;
+border: none;
+border-radius: 20px;
+width: 100px;
+height: 40px;
+text-transform: capitalize;
+font-size: 15px;
+}
+div i{
+position: relative;
+left: 350px;
+color: white;
+
+}
+div ul{
+display: flex;
+align-items: center;
+justify-content: space-around;
+margin-top: 20px;
+}
+div ul li a{
+color: white;
+padding: 10px;
+text-transform: uppercase;
+transition: 0.5s;
+}
+div ul li a:hover{
+background-color: #e214b5;
+border-radius: 10px;
+}
+
+div ul button{
+padding: 15px;
+border-radius: 20px;
+width: 150px;
+outline: none;
+border: none;
+cursor: pointer;
+background-color: #e214b5;
+color: white;
+text-transform: uppercase;
+
+
+}
+.content{
+    padding: 20px;
+   background-image: linear-gradient( #130e87,#8c17b3 );
+border-radius:1px 1px 300px 125px ;
+ height: 700px;
+
+}
+
+.right{
+margin: 100px 0 0 100px;
+
+
+}
+
+.right h1{
+color: white;
+font-size: 100px;
+
+}
+.right h3{
+color: white;
+line-height: 40px;
+padding: 10px;
+width:fit-content ;
+word-spacing: 20px;
+}
+.right  h2{
+color: white;
+width: 500px;
+font-size: 40px;
+}
+.right button{
+padding: 15px;
+border-radius: 20px;
+width: 300px;
+outline: none;
+border: none;
+cursor: pointer;
+background-color: #e214b5;
+color: white;
+text-transform: uppercase;
+margin-top: 15px;
+}
+
+.contact {
+    margin-top: 80px;
+    text-align: center;
+
+}
+
+.contact h1{
+font-size: 100px;
+color: blue;
+
+
+
+}
+.contact h2{
+padding: 80px;
+}
+
+.contact p{
+   
+color: #01011db0;
+width: 700px;
+margin:auto ;
+font-size: 25px;
+}
+.contact  span{
+    color: blue;
+}
+.contact button{
+background-color: #4a43ec;
+color: white;
+width: fit-content;
+border: none;
+margin: 100px;
+border-radius: 40px;
+padding: 20px;
+text-transform:uppercase;
+cursor: pointer;
+}
+.videoo{
+    text-align: center;
+    margin: auto;
+
+
+}
+svg  {
+    width: 70px;
+position: relative;
+bottom: 250px;
+left:340px ; 
+
+}
+
+video  {
+
+box-shadow: 1px 1px 20px 10px       #104def ;
+margin-bottom:50px ;
+cursor: pointer;
+width: 600px;
+}
+.card-img-1{
+ display: flex;
+ background-color: #f4f7ff;
+gap: 10px;
+
+}
+
+
+
+.item{
+background-image: url(img/category-thumb-business-large.jpg);
+background-repeat: no-repeat;
+height: 800px;
+background-size: 100% 100%;
+margin-bottom: 50px;
+}
+
+.item-1 img{
+height: 300px;
+margin: 80px;
+
+}
+
+.item-2 img{
+     height: 250px;
+     margin: 80px;
+     position: relative;
+     top: 160px;
+     right: 50px;
+
+}
+
+.item-3 img{
+    height: 250px;
+    position: relative;
+    right: 50px;
+    top: 40px;
+}
+
+
+.card-img-2{
+    display: flex;
+    background-color: #f4f7ff;
+ 
+
+
+
+}
+.item-4 img{
+    height: 200px;
+    margin: 80px;
+    position: relative;
+    bottom: 60px;
+
+}
+
+.item-5 img{
+    height: 250px;
+    margin: 80px;
+    position: relative;
+    right: 90px;
+    top: 70px;
+}
+
+.item-6 img{
+
+    height: 250px;
+    position: relative;
+    right: 75px;
+    top: 65px;  
+}
+.And{
+    margin: 100px;
+   text-align: center; 
+   
+}
+
+.And button{
+
+    background-color: #4a43ec;
+    color: white;
+    width: fit-content;
+    border: none;
+    margin: 100px;
+    border-radius: 40px;
+    padding: 20px;
+    text-transform:uppercase;
+    cursor: pointer;
+
+}
+.title{
+    margin-top: 80px;
+    text-align: center;
+    background-color: #f4f7ff;
+
+}
+.title h1{
+    font-size: 100px;
+color: blue;
+}
+
+.title h2{
+   
+    
+padding: 80px;
+}
+.title p {
+ 
+color: #01011db0;
+    width: 700px;
+    margin:auto ;
+    font-size: 25px;
+
+
+}
+.title  span{
+color: blue;
+
+}
+
+.code{
+display: flex;
+justify-content: space-around;
+background-color: #e3ecff;
+padding: 50px;
+
+}
+.code a{
+display: block;
+padding: 20px;
+background-color: #ff3cd445;
+margin: 40px;
+width: 140px;
+border-radius: 20px;
+text-align: center;
+align-items: center;
+transition: 1s;
+}
+.code a:hover{
+   padding: 25px;
+    
+}
+
+.code img{
+    height: 430px;
+
+
+}
+
+.code .circle{
+background-color: #104def12;
+width: 100px;
+height: 100px;
+border-radius: 50px;
+position: relative;
+
+bottom: 90px;
+
+}
+.column{
+display: flex;
+justify-content: space-between;
+}
+.column img{
+width: 800px;
+
+}
+.column  .column-title{
+width: 400px;
+padding: 20px;
+
+
+}
+
+.column .card-1 img{
+position:relative;
+width: 400px;
+left: 500px;
+bottom: 302px;
+}
+
+.column  .column-title button{
+padding: 20px;
+margin: 20px;
+cursor: pointer;
+outline: none;
+border: none;
+background-color: #104def;
+color: white;
+width: 300px;
+border-radius:30px ;
+
+}
+
+.column-title h2{
+color: #104def;
+font-size: 80px;
+margin: 50px;
+
+}
+.column-title h3{
+padding: 30px;
+font-size: 40px;
+}
+.column-title p{
+    margin-left: 30px;
+    width:300px;
+    color: #01011db0;
+    line-height: 25px;
+    font-size: 20px;
+}
+
+.animation{
+width: 100px;
+height: 100px;
+background-color: #104def;
+animation-name: omar ;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-delay: 1s;
+margin-bottom: 500px;
+border-radius: 10px;
+cursor: pointer;
+}
+@keyframes omar{
+
+0%{
+background-color: aqua;
+translate:0 0 ;
+    rotate: 60deg;
+}
+25%{
+background-color: coral;
+translate:0 400px ;
+rotate: 90deg;
+
+}
+50%{
+background-color: deeppink;
+translate: 900px 400px ;
+rotate: 120deg;
+
+
+}
+75%{
+background-color: rgba(255, 20, 145, 0.594);
+translate: 900px 0 ;
+rotate: 270deg;
+
+}
+100%{
+background-color: red;
+translate: 0 0 ;
+rotate: 360deg;
+
+}
+
+
+
+}
